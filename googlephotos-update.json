@@ -1,6 +1,6 @@
 {
-  "version": "v8.2.1.1030128190 (patches 1.7.0.mpp)",
-  "versionCode": 7,
-  "zipUrl": "https://github.com/subzy101/Vanced/releases/download/7/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
+  "version": "v8.2.1.1030128190 (patches 1.8.0.mpp)",
+  "versionCode": 8,
+  "zipUrl": "https://github.com/subzy101/Vanced/releases/download/8/googlephotos-devanced-module-v8.2.1.1030128190-all.zip",
   "changelog": "https://raw.githubusercontent.com/subzy101/Vanced/update/build.md"
 }
